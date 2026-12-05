@@ -1,5 +1,5 @@
 ## 💫 About Me
-Frontend Engineer (React) with 5+ years of professional experience building scalable, business-impacting digital products across construction, property, and enterprise environments.
+Frontend Engineer (React) with approximately 6 years of professional experience building scalable, business-impacting digital products across construction, property, and enterprise environments.
 
 Specialized in **React, TypeScript, and frontend architecture**, with strong experience translating complex operational workflows into intuitive, high-performance user experiences.  
 Background in **corporate strategy & leadership**, enabling strong stakeholder communication and product-oriented engineering decisions.
